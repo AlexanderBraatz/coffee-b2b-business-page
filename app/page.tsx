@@ -1,103 +1,221 @@
-import Image from "next/image";
+import { Button } from '@/components/ui/button';
+import { Search, Star } from 'lucide-react';
+import Image from 'next/image';
 
-export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+export default function WineLandingPage() {
+	return (
+		<div className="min-h-screen bg-wine-cream relative overflow-hidden">
+			{/* Background decorative elements */}
+			<div className="absolute inset-0 pointer-events-none">
+				{/* Top decorative circles */}
+				<div className="absolute top-16 left-1/3 w-32 h-32 bg-wine-burgundy rounded-full opacity-80"></div>
+				<div className="absolute top-20 left-1/2 w-24 h-24 bg-wine-mauve rounded-full opacity-70"></div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
-  );
+				{/* Bottom decorative circles */}
+				<div className="absolute bottom-32 left-16 w-40 h-40 bg-wine-mauve rounded-full opacity-60"></div>
+				<div className="absolute bottom-20 left-32 w-32 h-32 bg-wine-burgundy rounded-full opacity-70"></div>
+
+				{/* Right side large circles */}
+				<div className="absolute bottom-0 right-0 w-80 h-80 bg-wine-burgundy rounded-full opacity-50 translate-x-1/3 translate-y-1/3"></div>
+				<div className="absolute bottom-10 right-20 w-60 h-60 bg-wine-mauve rounded-full opacity-60"></div>
+				<div className="absolute bottom-32 right-40 w-40 h-40 bg-wine-light-mauve rounded-full opacity-80"></div>
+			</div>
+
+			{/* Wavy line decorations */}
+			<div className="absolute top-40 left-0 right-0 h-px">
+				<svg
+					className="w-full h-8"
+					viewBox="0 0 1200 32"
+					fill="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<path
+						d="M0 16C50 8 100 24 150 16C200 8 250 24 300 16C350 8 400 24 450 16C500 8 550 24 600 16C650 8 700 24 750 16C800 8 850 24 900 16C950 8 1000 24 1050 16C1100 8 1150 24 1200 16"
+						stroke="#8B1538"
+						strokeWidth="1"
+						opacity="0.3"
+					/>
+				</svg>
+			</div>
+
+			<div className="absolute bottom-0 left-0 right-0 h-px">
+				<svg
+					className="w-full h-8"
+					viewBox="0 0 1200 32"
+					fill="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<path
+						d="M0 16C50 8 100 24 150 16C200 8 250 24 300 16C350 8 400 24 450 16C500 8 550 24 600 16C650 8 700 24 750 16C800 8 850 24 900 16C950 8 1000 24 1050 16C1100 8 1150 24 1200 16"
+						stroke="#8B1538"
+						strokeWidth="1"
+						opacity="0.3"
+					/>
+				</svg>
+			</div>
+
+			{/* Header */}
+			<header className="relative z-10 px-6 py-6">
+				<div className="max-w-7xl mx-auto flex items-center justify-between">
+					{/* Logo */}
+					<div className="flex items-center gap-3">
+						<div className="w-12 h-12 bg-wine-burgundy rounded-full flex items-center justify-center">
+							<span className="text-white font-bold text-lg">W</span>
+						</div>
+						<span className="font-semibold text-lg text-gray-900">
+							WINERY LOGO
+						</span>
+					</div>
+
+					{/* Navigation */}
+					<nav className="hidden md:flex items-center gap-8">
+						<a
+							href="#"
+							className="text-gray-900 font-medium hover:text-wine-burgundy transition-colors"
+						>
+							HOME
+						</a>
+						<a
+							href="#"
+							className="text-gray-900 font-medium hover:text-wine-burgundy transition-colors"
+						>
+							ABOUT US
+						</a>
+						<a
+							href="#"
+							className="text-gray-900 font-medium hover:text-wine-burgundy transition-colors"
+						>
+							BLOG
+						</a>
+						<a
+							href="#"
+							className="text-gray-900 font-medium hover:text-wine-burgundy transition-colors"
+						>
+							SUPPORT
+						</a>
+						<a
+							href="#"
+							className="text-gray-900 font-medium hover:text-wine-burgundy transition-colors"
+						>
+							CONTACT
+						</a>
+					</nav>
+
+					{/* Search Icon */}
+					<Button
+						variant="ghost"
+						size="icon"
+						className="text-gray-900 hover:text-wine-burgundy"
+					>
+						<Search className="h-5 w-5" />
+					</Button>
+				</div>
+			</header>
+
+			{/* Main Content */}
+			<main className="relative z-10 px-6 py-12">
+				<div className="max-w-7xl mx-auto">
+					<div className="grid lg:grid-cols-2 gap-12 items-center">
+						{/* Left Content */}
+						<div className="space-y-8">
+							<div className="space-y-6">
+								<p className="text-wine-mauve font-medium text-sm tracking-widest uppercase">
+									Original winery recipe since 1900
+								</p>
+
+								<div className="space-y-4">
+									<h1 className="font-playfair text-6xl lg:text-7xl font-bold text-gray-900 leading-tight">
+										Wine Tasting
+										<br />
+										Experience
+									</h1>
+									<div className="flex items-center gap-2">
+										<Star className="h-6 w-6 text-wine-burgundy fill-wine-burgundy" />
+									</div>
+								</div>
+							</div>
+
+							<Button
+								className="bg-wine-burgundy hover:bg-wine-dark-purple text-white px-8 py-6 text-lg font-semibold"
+								size="lg"
+							>
+								BUY TICKETS
+							</Button>
+						</div>
+
+						{/* Right Content */}
+						<div className="relative">
+							{/* Main Image */}
+							<div className="relative">
+								<div className="w-80 h-96 mx-auto bg-gray-200 rounded-3xl overflow-hidden border-4 border-white shadow-2xl">
+									<Image
+										src="/elegant-man-holding-wine-glass-in-black-and-white.png"
+										alt="Man holding wine glass"
+										width={320}
+										height={400}
+										className="w-full h-full object-cover grayscale"
+									/>
+								</div>
+
+								{/* Quality Badge */}
+								<div className="absolute -top-4 -right-8">
+									<div className="w-32 h-32 bg-white rounded-full border-4 border-wine-mauve flex flex-col items-center justify-center text-center p-2 shadow-lg">
+										<span className="text-wine-mauve text-xs font-semibold leading-tight">
+											PREMIUM QUALITY
+										</span>
+										<span className="text-2xl font-bold text-wine-burgundy">
+											700ml
+										</span>
+										<span className="text-wine-mauve text-xs font-semibold leading-tight">
+											LOCAL FRESH GRAPES
+										</span>
+									</div>
+								</div>
+
+								{/* Arrow indicator */}
+								<div className="absolute -bottom-8 right-8">
+									<div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg">
+										<svg
+											className="w-6 h-6 text-wine-burgundy"
+											fill="none"
+											stroke="currentColor"
+											viewBox="0 0 24 24"
+										>
+											<path
+												strokeLinecap="round"
+												strokeLinejoin="round"
+												strokeWidth={2}
+												d="M9 5l7 7-7 7"
+											/>
+										</svg>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</main>
+
+			{/* Bottom Info Section */}
+			<section className="relative z-10 mt-16 px-6 py-8 bg-white/50">
+				<div className="max-w-7xl mx-auto">
+					<div className="relative">
+						{/* Left decorative circle */}
+						<div className="absolute -left-8 top-1/2 -translate-y-1/2 w-16 h-16 bg-wine-mauve rounded-full opacity-70"></div>
+
+						{/* Right decorative circle */}
+						<div className="absolute -right-8 top-1/2 -translate-y-1/2 w-16 h-16 bg-wine-burgundy rounded-full opacity-70"></div>
+
+						<p className="text-gray-700 text-sm leading-relaxed max-w-4xl">
+							Lorem ipsum dolor sit amet lux ex consectetur tex joca lorem cool
+							ex sectetur adipiscing elit ex lorem nunca accumsan justo te lusto
+							aliquam faucibus lorem ipsum dolor sit amet wine ex consectetur
+							tex joca lorem cool ex sectetur adipiscing ex lorem ipsum dolor
+							sit amet wine
+						</p>
+					</div>
+				</div>
+			</section>
+		</div>
+	);
 }
