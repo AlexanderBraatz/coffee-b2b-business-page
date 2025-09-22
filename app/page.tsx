@@ -23,12 +23,13 @@ export default function WineLandingPage() {
 				</div>
 				{/* <div className="absolute top-20 left-1/2 w-24 h-24 bg-wine-mauve rounded-full opacity-70"></div> */}
 				{/* Bottom decorative circles */}
-				<div className="absolute bottom-32 left-16 w-40 h-40 bg-wine-mauve rounded-full opacity-60"></div>
-				<div className="absolute bottom-20 left-32 w-32 h-32 bg-wine-burgundy rounded-full opacity-70"></div>
+				{/* <div className="absolute bottom-32 left-16 w-40 h-40 bg-wine-mauve rounded-full opacity-60"></div>
+				<div className="absolute bottom-20 left-32 w-32 h-32 bg-wine-burgundy rounded-full opacity-70"></div> */}
 				{/* Right side large circles */}
-				<div className="absolute bottom-0 right-0 w-80 h-80 bg-wine-burgundy rounded-full opacity-50 translate-x-1/3 translate-y-1/3"></div>
+				{/* <div className="absolute bottom-0 right-0 w-80 h-80 radial-gradient-mauve rounded-full opacity-50 "></div>
+				<div className="absolute bottom-0 right-0 bg-black w-80 h-80 bg-wine-burgundy rounded-full opacity-50 translate-x-1/3 translate-y-1/3"></div>
 				<div className="absolute bottom-10 right-20 w-60 h-60 bg-wine-mauve rounded-full opacity-60"></div>
-				<div className="absolute bottom-32 right-40 w-40 h-40 bg-wine-light-mauve rounded-full opacity-80"></div>
+				<div className="absolute bottom-32 right-40 w-40 h-40 bg-wine-light-mauve rounded-full opacity-80"></div> */}
 			</div>
 
 			{/* Wavy line decorations */}
@@ -213,6 +214,8 @@ export default function WineLandingPage() {
 									LOCAL FRESH GRAPES
 								</span>
 							</div> */}
+							<div className="absolute bottom-0 right-0 w-50 h-50 radial-gradient-mauve rounded-full opacity-50 "></div>
+							<div className="absolute bottom-0 right-24 w-50 h-50 radial-gradient-burgundy rounded-full opacity-50 "></div>
 						</div>
 
 						{/* 						<div className="bg-black w-40 h-0.5 absolute bottom-1"></div> */}

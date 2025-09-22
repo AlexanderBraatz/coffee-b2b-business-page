@@ -181,6 +181,16 @@
 		#f5f1e8 100%
 	);
 }
+.radial-gradient-mauve {
+	background: radial-gradient(circle, transparent 40%, var(--wine-mauve) 40%);
+}
+.radial-gradient-burgundy {
+	background: radial-gradient(
+		circle,
+		transparent 40%,
+		var(--wine-burgundy) 40%
+	);
+}
 
 .dark {
 	--background: oklch(0.145 0 0);
