@@ -166,6 +166,20 @@
 	--wine-light-mauve: #e6c7e6;
 	--wine-cream: #f5f1e8;
 	--wine-dark-purple: #6b1e3a;
+	--wine-background-light: #fbf7ee;
+}
+.background-gradient-cream {
+	background-size: 100% 24px;
+	background-position: 0px 0px;
+	background-image: repeating-linear-gradient(
+		0deg,
+		#f5f1e8 0%,
+		#f5f1e8 36%,
+		#fbf7ee 42%,
+		#fbf7ee 54%,
+		#f5f1e8 61%,
+		#f5f1e8 100%
+	);
 }
 
 .dark {

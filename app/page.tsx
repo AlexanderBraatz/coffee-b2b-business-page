@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 export default function WineLandingPage() {
 	return (
-		<div className="min-h-screen bg-wine-cream relative overflow-hidden">
+		<div className="min-h-screen  relative overflow-hidden background-gradient-cream">
 			{/* Background decorative elements */}
 			<div className="absolute inset-0 pointer-events-none">
 				{/* Top decorative circles */}
@@ -38,7 +38,7 @@ export default function WineLandingPage() {
 				</svg>
 			</div>
 
-			<div className="absolute bottom-0 left-0 right-0 h-px">
+			<div className="absolute bottom-10 left-0 right-0 h-px">
 				<svg
 					className="w-full h-8"
 					viewBox="0 0 1200 32"
