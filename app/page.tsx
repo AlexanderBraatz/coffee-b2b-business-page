@@ -55,15 +55,15 @@ export default function WineLandingPage() {
 			</div>
 
 			{/* Header */}
-			<header className="relative z-10 px-6 py-6">
+			<header className="relative z-10 px-6 py-[30px]">
 				<div className="max-w-7xl mx-auto flex items-center justify-between">
 					{/* Logo */}
 					<div className="flex items-center gap-3">
-						<div className="w-12 h-12 bg-wine-burgundy rounded-full flex items-center justify-center">
-							<span className="text-white font-bold text-lg">W</span>
+						<div className="w-6 h-6 bg-wine-burgundy rounded-full flex items-center justify-center">
+							<span className="text-white font-bold text-lg">B</span>
 						</div>
 						<span className="font-semibold text-lg text-gray-900">
-							WINERY LOGO
+							Bru house
 						</span>
 					</div>
 
@@ -99,23 +99,25 @@ export default function WineLandingPage() {
 						>
 							CONTACT
 						</a>
+						{/* Search Icon */}
+						<Button
+							variant="ghost"
+							size="icon"
+							className="text-gray-900 hover:text-wine-burgundy"
+						>
+							<Search className="h-5 w-5" />
+						</Button>
 					</nav>
-
-					{/* Search Icon */}
-					<Button
-						variant="ghost"
-						size="icon"
-						className="text-gray-900 hover:text-wine-burgundy"
-					>
-						<Search className="h-5 w-5" />
-					</Button>
 				</div>
 			</header>
 
 			{/* Main Content */}
-			<main className="relative z-10 px-6 py-12">
-				<div className="max-w-7xl mx-auto">
-					<div className="grid lg:grid-cols-2 gap-12 items-center">
+			<main className=" relative z-10 px-6 py-12 bg-red-200">
+				<div className="max-w-7xl mx-auto bg-red-300">
+					<div className="relative grid lg:grid-cols-3 gap-12 items-center bg-red-400">
+						<div className="bg-black w-7xl h-0.5 absolute top-0"></div>
+						<div className="bg-black w-7xl h-0.5 absolute bottom-0"></div>
+						<div className="bg-black w-0.5 h-full absolute right-0"></div>
 						{/* Left Content */}
 						<div className="space-y-8">
 							<div className="space-y-6">
@@ -124,7 +126,7 @@ export default function WineLandingPage() {
 								</p>
 
 								<div className="space-y-4">
-									<h1 className="font-playfair text-6xl lg:text-7xl font-bold text-gray-900 leading-tight">
+									<h1 className="font-playfair text-6xl lg:text-7xl font-bold text-gray-900 leading-tight text-nowrap">
 										Wine Tasting
 										<br />
 										Experience
@@ -143,55 +145,61 @@ export default function WineLandingPage() {
 							</Button>
 						</div>
 
-						{/* Right Content */}
-						<div className="relative">
+						{/* center Content */}
+						<div className="relative bg-amber-300">
 							{/* Main Image */}
 							<div className="relative">
-								<div className="w-80 h-96 mx-auto bg-gray-200 rounded-3xl overflow-hidden border-4 border-white shadow-2xl">
-									<Image
-										src="/elegant-man-holding-wine-glass-in-black-and-white.png"
-										alt="Man holding wine glass"
-										width={320}
-										height={400}
-										className="w-full h-full object-cover grayscale"
-									/>
-								</div>
-
-								{/* Quality Badge */}
-								<div className="absolute -top-4 -right-8">
-									<div className="w-32 h-32 bg-white rounded-full border-4 border-wine-mauve flex flex-col items-center justify-center text-center p-2 shadow-lg">
-										<span className="text-wine-mauve text-xs font-semibold leading-tight">
-											PREMIUM QUALITY
-										</span>
-										<span className="text-2xl font-bold text-wine-burgundy">
-											700ml
-										</span>
-										<span className="text-wine-mauve text-xs font-semibold leading-tight">
-											LOCAL FRESH GRAPES
-										</span>
+								<div className="mx-[max(auto, 20px)] w-[434px] h-[644px] bg-transparent rounded-3xl rounded-b-none rounded-t-full  border-black border-2">
+									<div className="w-[430px] h-[640px] scale-x-92 scale-y-94  bg-gray-900 rounded-3xl rounded-b-none rounded-t-full overflow-hidden shadow-2xl flex flex-col justify-end">
+										<div className="w-[430px] h-[540px]">
+											<Image
+												src="/elegant-man-holding-wine-glass-in-black-and-white.png"
+												alt="Man holding wine glass"
+												width={781}
+												height={784}
+												className=" bottom-0 w-full h-full object-cover grayscale"
+											/>
+										</div>
 									</div>
 								</div>
+								<div className="relative">
+									{/* Quality Badge */}
+									<div className="absolute -top-4 -right-8">
+										<div className="w-32 h-32 bg-white rounded-full border-4 border-wine-mauve flex flex-col items-center justify-center text-center p-2 shadow-lg">
+											<span className="text-wine-mauve text-xs font-semibold leading-tight">
+												PREMIUM QUALITY
+											</span>
+											<span className="text-2xl font-bold text-wine-burgundy">
+												700ml
+											</span>
+											<span className="text-wine-mauve text-xs font-semibold leading-tight">
+												LOCAL FRESH GRAPES
+											</span>
+										</div>
+									</div>
 
-								{/* Arrow indicator */}
-								<div className="absolute -bottom-8 right-8">
-									<div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg">
-										<svg
-											className="w-6 h-6 text-wine-burgundy"
-											fill="none"
-											stroke="currentColor"
-											viewBox="0 0 24 24"
-										>
-											<path
-												strokeLinecap="round"
-												strokeLinejoin="round"
-												strokeWidth={2}
-												d="M9 5l7 7-7 7"
-											/>
-										</svg>
+									{/* Arrow indicator */}
+									<div className="absolute -bottom-8 right-8">
+										<div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg">
+											<svg
+												className="w-6 h-6 text-wine-burgundy"
+												fill="none"
+												stroke="currentColor"
+												viewBox="0 0 24 24"
+											>
+												<path
+													strokeLinecap="round"
+													strokeLinejoin="round"
+													strokeWidth={2}
+													d="M9 5l7 7-7 7"
+												/>
+											</svg>
+										</div>
 									</div>
 								</div>
 							</div>
 						</div>
+						{/* 						<div className="bg-black w-40 h-0.5 absolute bottom-1"></div> */}
 					</div>
 				</div>
 			</main>
