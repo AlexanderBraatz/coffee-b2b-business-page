@@ -15,13 +15,16 @@ export default function WineLandingPage() {
 			{/* Background decorative elements */}
 			<div className="absolute inset-0 pointer-events-none">
 				{/* Top decorative circles */}
-				<div className="absolute top-16 left-1/3 w-32 h-32 bg-wine-burgundy rounded-full opacity-80"></div>
-				<div className="absolute top-20 left-1/2 w-24 h-24 bg-wine-mauve rounded-full opacity-70"></div>
-
+				<div className="absolute top-[81px] left-[39%] overflow-hidden w-32 h-16">
+					<div className="absolute w-32 h-32 bg-wine-mauve rounded-full opacity-80"></div>
+				</div>
+				<div className="absolute top-[81px] left-1/3 overflow-hidden w-32 h-16">
+					<div className="absolute w-32 h-32 bg-wine-burgundy rounded-full opacity-80"></div>
+				</div>
+				{/* <div className="absolute top-20 left-1/2 w-24 h-24 bg-wine-mauve rounded-full opacity-70"></div> */}
 				{/* Bottom decorative circles */}
 				<div className="absolute bottom-32 left-16 w-40 h-40 bg-wine-mauve rounded-full opacity-60"></div>
 				<div className="absolute bottom-20 left-32 w-32 h-32 bg-wine-burgundy rounded-full opacity-70"></div>
-
 				{/* Right side large circles */}
 				<div className="absolute bottom-0 right-0 w-80 h-80 bg-wine-burgundy rounded-full opacity-50 translate-x-1/3 translate-y-1/3"></div>
 				<div className="absolute bottom-10 right-20 w-60 h-60 bg-wine-mauve rounded-full opacity-60"></div>
@@ -126,29 +129,39 @@ export default function WineLandingPage() {
 						<div className="bg-black w-7xl h-0.5 absolute bottom-0"></div>
 						<div className="bg-black w-0.5 h-full absolute right-0"></div>
 						{/* Left Content */}
-						<div className="space-y-8 flex-1">
-							<div className="space-y-6">
-								<p className="text-wine-mauve font-medium text-sm tracking-widest uppercase">
-									Papua new guinea to England
-								</p>
+						<div className="flex-1 flex flex-col justify-between">
+							<div className=" space-y-8  ">
+								<div className="space-y-6">
+									<p className="text-wine-mauve font-medium text-md tracking-widest uppercase">
+										Papua new guinea to England
+									</p>
 
-								<div className={`${PlayfairDisplayFont.className} space-y-4`}>
-									<h1 className="font-playfair text-6xl lg:text-7xl font-bold text-gray-900 leading-tight text-nowrap">
-										Coffee delivered
-										<br />
-										strait to you
-										<Star className="inline h-6 w-6 relative top-4 left-1 text-wine-burgundy fill-wine-burgundy" />
-									</h1>
-									<div className="flex items-center gap-2"></div>
+									<div className={`${PlayfairDisplayFont.className} space-y-4`}>
+										<h1 className="font-playfair text-6xl lg:text-7xl font-bold text-gray-900 leading-tight text-nowrap">
+											Coffee delivered
+											<br />
+											strait to you
+											<Star className="inline h-6 w-6 relative top-4 left-1 text-wine-burgundy fill-wine-burgundy" />
+										</h1>
+										<div className="flex items-center gap-2"></div>
+									</div>
+								</div>
+
+								<Button
+									className="bg-wine-burgundy hover:bg-wine-dark-purple text-white px-8 py-6 text-lg font-semibold rounded-none"
+									size="lg"
+								>
+									GET SAMPLE
+								</Button>
+							</div>
+							<div className="relative w-full h-32  ">
+								<div className="absolute -bottom-[104px] right-0 overflow-hidden w-32 h-16">
+									<div className="absolute w-32 h-32 bg-wine-mauve rounded-full opacity-80"></div>
+								</div>
+								<div className="absolute -bottom-[104px] right-20 overflow-hidden w-32 h-16">
+									<div className="absolute w-32 h-32 bg-wine-burgundy rounded-full opacity-80"></div>
 								</div>
 							</div>
-
-							<Button
-								className="bg-wine-burgundy hover:bg-wine-dark-purple text-white px-8 py-6 text-lg font-semibold rounded-none"
-								size="lg"
-							>
-								GET SAMPLE
-							</Button>
 						</div>
 
 						{/* center Content */}
@@ -179,12 +192,12 @@ export default function WineLandingPage() {
 										text="BRU*HOUSE*COFFEE*"
 										onHover="speedUp"
 										spinDuration={20000}
-										className="custom-class"
+										className="custom-class "
 									/>
 									<div className="flex justify-center items-center absolute w-44 h-44 top-0 left-0">
 										<HouseHeart
 											size={64}
-											color="var(--wine-cream)"
+											color="var(--wine-burgundy)"
 										/>
 									</div>
 								</div>

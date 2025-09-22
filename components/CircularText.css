@@ -5,10 +5,10 @@
 	position: relative;
 	height: 176px;
 	font-weight: bold;
-	color: #fff;
+	color: var(--color-wine-burgundy);
 	font-weight: 900;
 	text-align: center;
-	cursor: pointer;
+	cursor: default;
 	transform-origin: 50% 50%;
 	-webkit-transform-origin: 50% 50%;
 }
