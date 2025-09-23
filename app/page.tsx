@@ -11,12 +11,7 @@ export default function WineLandingPage() {
       {/* Background decorative elements */}
       <div className="pointer-events-none absolute inset-0">
         {/* Top decorative circles */}
-        <div className="absolute top-[81px] left-[39%] h-16 w-32 overflow-hidden">
-          <div className="bg-wine-mauve absolute h-32 w-32 rounded-full opacity-80"></div>
-        </div>
-        <div className="absolute top-[81px] left-1/3 h-16 w-32 overflow-hidden">
-          <div className="bg-wine-burgundy absolute h-32 w-32 rounded-full opacity-80"></div>
-        </div>
+
         {/* <div className="absolute top-20 left-1/2 w-24 h-24 bg-wine-mauve rounded-full opacity-70"></div> */}
         {/* Bottom decorative circles */}
         {/* <div className="bg-wine-mauve absolute bottom-32 left-16 h-40 w-40 rounded-full opacity-60"></div> */}
@@ -30,7 +25,7 @@ export default function WineLandingPage() {
 
       {/* Wavy line decorations */}
       <div className="absolute top-40 right-0 left-0 h-px">
-        <svg
+        {/* <svg
           className="h-8 w-full"
           viewBox="0 0 1200 32"
           fill="none"
@@ -42,11 +37,11 @@ export default function WineLandingPage() {
             strokeWidth="1"
             opacity="0.3"
           />
-        </svg>
+        </svg> */}
       </div>
 
       <div className="absolute right-0 bottom-10 left-0 h-px">
-        <svg
+        {/* <svg
           className="h-8 w-full"
           viewBox="0 0 1200 32"
           fill="none"
@@ -58,7 +53,7 @@ export default function WineLandingPage() {
             strokeWidth="1"
             opacity="0.3"
           />
-        </svg>
+        </svg> */}
       </div>
 
       {/* Header */}
@@ -126,7 +121,48 @@ export default function WineLandingPage() {
             <div className="absolute bottom-0 h-0.5 w-7xl bg-black"></div>
             <div className="absolute right-0 h-full w-0.5 bg-black"></div>
             {/* Left Content */}
-            <div className="flex flex-1 flex-col justify-between">
+            <div className="relative flex h-[644px] flex-0 flex-col justify-between">
+              {/* decorative circles on top */}
+              <div className="absolute -top-[64px] right-[35px] h-16 w-32 overflow-hidden">
+                <div className="bg-wine-mauve absolute h-32 w-32 rounded-full opacity-80"></div>
+              </div>
+              <div className="absolute -top-[64px] right-[115px] h-16 w-32 overflow-hidden">
+                <div className="bg-wine-burgundy absolute h-32 w-32 rounded-full opacity-80"></div>
+              </div>
+              <div className="relative -top-[9px]">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="640"
+                  height="40"
+                  viewBox="0 0 640 40"
+                >
+                  {/* <!-- midline at y=20, amplitude ≈10, wavelength ≈80 --> */}
+                  <path
+                    d="M 0 10 
+C 20 10 20 30 40 30
+C 60 30 60 10 80 10
+C 100 10 100 30 120 30
+C 140 30 140 10 160 10
+C 180 10 180 30 200 30
+C 220 30 220 10 240 10
+C 260 10 260 30 280 30
+C 300 30 300 10 320 10
+C 340 10 340 30 360 30
+C 380 30 380 10 400 10
+C 420 10 420 30 440 30
+C 460 30 460 10 480 10
+C 500 10 500 30 520 30
+C 540 30 540 10 560 10
+C 580 10 580 30 600 30
+C 620 30 620 10 640 10
+"
+                    fill="none"
+                    stroke="#222"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
               <div className="space-y-8">
                 <div className="space-y-6">
                   <p className="text-wine-mauve text-md font-medium tracking-widest uppercase">
@@ -152,10 +188,10 @@ export default function WineLandingPage() {
                 </Button>
               </div>
               <div className="relative h-32 w-full">
-                <div className="absolute right-0 -bottom-[104px] h-16 w-32 overflow-hidden">
+                <div className="absolute right-0 bottom-[2px] h-16 w-32 overflow-hidden">
                   <div className="bg-wine-mauve absolute h-32 w-32 rounded-full opacity-80"></div>
                 </div>
-                <div className="absolute right-20 -bottom-[104px] h-16 w-32 overflow-hidden">
+                <div className="absolute right-20 bottom-[2px] h-16 w-32 overflow-hidden">
                   <div className="bg-wine-burgundy absolute h-32 w-32 rounded-full opacity-80"></div>
                 </div>
               </div>
@@ -181,7 +217,7 @@ export default function WineLandingPage() {
               </div>
             </div>
             {/* Right content */}
-            <div className="relative h-[644px] w-44">
+            <div className="relative h-[644px] w-44 flex-1">
               {/* Quality Badge */}
               <div>
                 <div className="absolute top-0 left-0 h-44 w-44">
