@@ -161,12 +161,19 @@
   --sidebar-ring: oklch(0.708 0 0);
 
   /* Adding custom wine theme colors */
-  --wine-burgundy: #8b1538;
+  /* --wine-burgundy: #8b1538;
   --wine-mauve: #c8a2c8;
   --wine-light-mauve: #e6c7e6;
   --wine-cream: #f5f1e8;
   --wine-dark-purple: #6b1e3a;
-  --wine-background-light: #fbf7ee;
+  --wine-background-light: #fbf7ee; */
+  --wine-burgundy: #8d1c1c; /* bold coffee berry red */
+  --wine-mauve: #9c6644; /* toasted caramel */
+  --wine-light-mauve: #e6beae; /* warm oatmilk */
+  --wine-cream: #fdf6ec; /* silky cream */
+  --wine-dark-purple: #3e2723; /* dark espresso */
+  --wine-background-light: #f9f4ef; /* latte foam */
+  --coffee-contrast: #2f3e55;
 }
 .background-gradient-cream {
   background-size: 100% 24px;
@@ -274,6 +281,7 @@
   --color-wine-light-mauve: var(--wine-light-mauve);
   --color-wine-cream: var(--wine-cream);
   --color-wine-dark-purple: var(--wine-dark-purple);
+  --color-coffee-contrast: var(--coffee-contrast);
 }
 
 @layer base {

@@ -77,9 +77,10 @@ export default function WineLandingPage() {
       <main className="relative z-10 px-6 py-9">
         <div className="mx-auto max-w-7xl">
           <div className="relative flex items-center gap-0">
-            <div className="absolute top-0 h-0.5 w-7xl bg-black"></div>
-            <div className="absolute bottom-0 h-0.5 w-7xl bg-black"></div>
+            <div className="absolute top-0 left-2 h-0.5 w-7xl bg-black"></div>
+            <div className="absolute bottom-0 left-2 h-0.5 w-7xl bg-black"></div>
             <div className="absolute right-0 h-full w-0.5 bg-black"></div>
+            <div className="absolute -right-2 h-full w-0.5 bg-black"></div>
             <div className="absolute bottom-0 -left-100 z-10 h-0.5 w-2xl bg-black"></div>
             <div className="absolute top-0 -left-100 z-10 h-0.5 w-2xl bg-black"></div>
 
@@ -128,7 +129,7 @@ C 620 30 620 10 640 10
               </div>
               <div className="space-y-8">
                 <div className="space-y-6">
-                  <p className="text-wine-mauve text-md font-medium tracking-widest uppercase">
+                  <p className="text-wine-mauve text-md relative -top-1.5 font-medium tracking-widest uppercase">
                     From: Papua new guinea to: England
                   </p>
 
@@ -164,7 +165,7 @@ C 620 30 620 10 640 10
               {/* Main Image */}
               <div className="relative">
                 <div className="mx-[max(auto, 20px)] h-[649px] w-[434px] rounded-3xl rounded-t-full rounded-b-none border-2 border-black bg-transparent">
-                  <div className="flex h-[645px] w-[430px] scale-x-92 scale-y-94 flex-col justify-end overflow-hidden rounded-3xl rounded-t-full rounded-b-none bg-gray-900 shadow-2xl">
+                  <div className="bg-coffee-contrast flex h-[645px] w-[430px] scale-x-92 scale-y-94 flex-col justify-end overflow-hidden rounded-3xl rounded-t-full rounded-b-none shadow-2xl">
                     <div className="h-[540px] w-[430px]">
                       <Image
                         src="/elegant-man-holding-wine-glass-in-black-and-white.png"
@@ -186,11 +187,30 @@ C 620 30 620 10 640 10
                   <CircularText
                     text="BRU*HOUSE*COFFEE*"
                     onHover="speedUp"
-                    spinDuration={20000}
+                    spinDuration={200}
                     className="custom-class"
                   />
                   <div className="absolute top-0 left-0 flex h-44 w-44 items-center justify-center">
-                    <HouseHeart size={64} color="var(--wine-burgundy)" />
+                    {/* <HouseHeart
+                      className="absolute opacity-60"
+                      size={64}
+                      color="var(--wine-burgundy)"
+                      fill="var(--coffee-contrast)"
+                    />
+                    <HouseHeart
+                      className="absolute"
+                      size={64}
+                      color="var(--wine-burgundy)"
+                    /> */}
+                    <div className="overflow-hidden rounded-xl">
+                      <Image
+                        src="/logo.jpg"
+                        alt="logo"
+                        width={94}
+                        height={84}
+                        className="bottom-0 h-full w-full object-cover"
+                      />
+                    </div>
                   </div>
                 </div>
               </div>
@@ -202,7 +222,7 @@ C 620 30 620 10 640 10
             <div className="radial-gradient-mauve absolute right-0 bottom-0 z-10 h-72 w-72 rounded-full opacity-50"></div>
             <div className="radial-gradient-burgundy absolute right-24 bottom-0 z-10 h-72 w-72 rounded-full opacity-50"></div>
 
-            <div className="absolute bottom-0 z-10 h-0.5 w-full bg-black"></div>
+            <div className="absolute bottom-0 left-2 z-10 h-0.5 w-full bg-black"></div>
             <div className="absolute bottom-0 -left-100 z-10 h-0.5 w-2xl bg-black"></div>
             <div className="h-[103px] min-w-[640px] flex-0 flex-col justify-between">
               <div className="absolute top-0 left-0 z-10 h-[103px] w-32 overflow-hidden">
@@ -220,8 +240,9 @@ C 620 30 620 10 640 10
               />
             </div>
             {/* Right Content */}
+            <div className="absolute right-0 h-full w-0.5 bg-black"></div>
+            <div className="absolute -right-2 h-full w-0.5 bg-black"></div>
             <div className="relative h-[103px] flex-1 flex-col justify-between overflow-hidden">
-              <div className="absolute right-0 h-full w-0.5 bg-black"></div>
               <div className="absolute left-0 h-full w-0.5 bg-black"></div>
 
               <div className="relative -top-[9px]">
