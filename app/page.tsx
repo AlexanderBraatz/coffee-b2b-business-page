@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Search, Star } from "lucide-react";
 import Image from "next/image";
 import CircularText from "@/components/CircularText";
-import { HouseHeart } from "lucide-react";
+// import { HouseHeart } from "lucide-react";
 import {} from "next/font/google";
 
 export default function WineLandingPage() {
@@ -397,11 +397,10 @@ C 620 30 620 10 640 10
             {/* <div className="bg-wine-burgundy absolute top-1/2 -right-8 h-16 w-16 -translate-y-1/2 rounded-full opacity-70"></div> */}
 
             <p className="max-w-4xl text-sm leading-relaxed text-gray-700">
-              Lorem ipsum dolor sit amet lux ex consectetur tex joca lorem cool
-              ex sectetur adipiscing elit ex lorem nunca accumsan justo te lusto
-              aliquam faucibus lorem ipsum dolor sit amet wine ex consectetur
-              tex joca lorem cool ex sectetur adipiscing ex lorem ipsum dolor
-              sit amet wine
+              This is a demo, for further details please contact:{" "}
+              <a className="underline" href="mailto:alex_braatz@icloud.com">
+                alex_braatz@icloud.com
+              </a>
             </p>
           </div>
         </div>
