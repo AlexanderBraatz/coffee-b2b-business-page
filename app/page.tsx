@@ -9,52 +9,12 @@ export default function WineLandingPage() {
   return (
     <div className="background-gradient-cream relative min-h-screen overflow-hidden">
       {/* Background decorative elements */}
-      <div className="pointer-events-none absolute inset-0">
-        {/* Top decorative circles */}
-
-        {/* <div className="absolute top-20 left-1/2 w-24 h-24 bg-wine-mauve rounded-full opacity-70"></div> */}
-        {/* Bottom decorative circles */}
-        {/* <div className="bg-wine-mauve absolute bottom-32 left-16 h-40 w-40 rounded-full opacity-60"></div> */}
-        {/* <div className="bg-wine-burgundy absolute bottom-20 left-32 h-32 w-32 rounded-full opacity-70"></div> */}
-        {/* Right side large circles */}
-        {/* <div className="radial-gradient-burgundy absolute right-0 bottom-0 h-80 w-80 rounded-full opacity-50"></div> */}
-        {/* <div className="bg-wine-burgundy absolute right-0 bottom-0 h-80 w-80 translate-x-1/3 translate-y-1/3 rounded-full opacity-50"></div> */}
-        {/* <div className="bg-wine-mauve absolute right-20 bottom-10 h-60 w-60 rounded-full opacity-60"></div> */}
-        {/* <div className="bg-wine-light-mauve absolute right-40 bottom-32 h-40 w-40 rounded-full opacity-80"></div> */}
-      </div>
+      <div className="pointer-events-none absolute inset-0"></div>
 
       {/* Wavy line decorations */}
-      <div className="absolute top-40 right-0 left-0 h-px">
-        {/* <svg
-          className="h-8 w-full"
-          viewBox="0 0 1200 32"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M0 16C50 8 100 24 150 16C200 8 250 24 300 16C350 8 400 24 450 16C500 8 550 24 600 16C650 8 700 24 750 16C800 8 850 24 900 16C950 8 1000 24 1050 16C1100 8 1150 24 1200 16"
-            stroke="#8B1538"
-            strokeWidth="1"
-            opacity="0.3"
-          />
-        </svg> */}
-      </div>
+      <div className="absolute top-40 right-0 left-0 h-px"></div>
 
-      <div className="absolute right-0 bottom-10 left-0 h-px">
-        {/* <svg
-          className="h-8 w-full"
-          viewBox="0 0 1200 32"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M0 16C50 8 100 24 150 16C200 8 250 24 300 16C350 8 400 24 450 16C500 8 550 24 600 16C650 8 700 24 750 16C800 8 850 24 900 16C950 8 1000 24 1050 16C1100 8 1150 24 1200 16"
-            stroke="#8B1538"
-            strokeWidth="1"
-            opacity="0.3"
-          />
-        </svg> */}
-      </div>
+      <div className="absolute right-0 bottom-10 left-0 h-px"></div>
 
       {/* Header */}
       <header className="relative z-10 px-6 py-[30px]">
@@ -114,14 +74,17 @@ export default function WineLandingPage() {
       </header>
 
       {/* Main Content */}
-      <main className="relative z-10 px-6 py-12">
+      <main className="relative z-10 px-6 py-9">
         <div className="mx-auto max-w-7xl">
           <div className="relative flex items-center gap-0">
             <div className="absolute top-0 h-0.5 w-7xl bg-black"></div>
             <div className="absolute bottom-0 h-0.5 w-7xl bg-black"></div>
             <div className="absolute right-0 h-full w-0.5 bg-black"></div>
+            <div className="absolute bottom-0 -left-100 z-10 h-0.5 w-2xl bg-black"></div>
+            <div className="absolute top-0 -left-100 z-10 h-0.5 w-2xl bg-black"></div>
+
             {/* Left Content */}
-            <div className="relative flex h-[644px] flex-0 flex-col justify-between">
+            <div className="relative flex h-[649px] flex-0 flex-col justify-between">
               {/* decorative circles on top */}
               <div className="absolute -top-[64px] right-[35px] h-16 w-32 overflow-hidden">
                 <div className="bg-wine-mauve absolute h-32 w-32 rounded-full opacity-80"></div>
@@ -158,15 +121,15 @@ C 620 30 620 10 640 10
 "
                     fill="none"
                     stroke="#222"
-                    stroke-width="2"
-                    stroke-linecap="round"
+                    strokeWidth="2"
+                    strokeLinecap="round"
                   />
                 </svg>
               </div>
               <div className="space-y-8">
                 <div className="space-y-6">
                   <p className="text-wine-mauve text-md font-medium tracking-widest uppercase">
-                    Papua new guinea to England
+                    From: Papua new guinea to: England
                   </p>
 
                   <div className={`space-y-4`}>
@@ -196,13 +159,12 @@ C 620 30 620 10 640 10
                 </div>
               </div>
             </div>
-
             {/* center Content */}
             <div className="relative">
               {/* Main Image */}
               <div className="relative">
-                <div className="mx-[max(auto, 20px)] h-[644px] w-[434px] rounded-3xl rounded-t-full rounded-b-none border-2 border-black bg-transparent">
-                  <div className="flex h-[640px] w-[430px] scale-x-92 scale-y-94 flex-col justify-end overflow-hidden rounded-3xl rounded-t-full rounded-b-none bg-gray-900 shadow-2xl">
+                <div className="mx-[max(auto, 20px)] h-[649px] w-[434px] rounded-3xl rounded-t-full rounded-b-none border-2 border-black bg-transparent">
+                  <div className="flex h-[645px] w-[430px] scale-x-92 scale-y-94 flex-col justify-end overflow-hidden rounded-3xl rounded-t-full rounded-b-none bg-gray-900 shadow-2xl">
                     <div className="h-[540px] w-[430px]">
                       <Image
                         src="/elegant-man-holding-wine-glass-in-black-and-white.png"
@@ -217,7 +179,7 @@ C 620 30 620 10 640 10
               </div>
             </div>
             {/* Right content */}
-            <div className="relative h-[644px] w-44 flex-1">
+            <div className="relative h-[649px] w-44 flex-1">
               {/* Quality Badge */}
               <div>
                 <div className="absolute top-0 left-0 h-44 w-44">
@@ -232,22 +194,173 @@ C 620 30 620 10 640 10
                   </div>
                 </div>
               </div>
-              {/* <div className=" mx-auto mt-4 w-32 h-32 bg-white rounded-full border-4 border-wine-mauve flex flex-col items-center justify-center text-center p-2 shadow-lg">
-								<span className="text-wine-mauve text-xs font-semibold leading-tight">
-									PREMIUM QUALITY
-								</span>
-								<span className="text-2xl font-bold text-wine-burgundy">
-									700ml
-								</span>
-								<span className="text-wine-mauve text-xs font-semibold leading-tight">
-									LOCAL FRESH GRAPES
-								</span>
-							</div> */}
-              <div className="radial-gradient-mauve absolute right-0 bottom-0 h-50 w-50 rounded-full opacity-50"></div>
-              <div className="radial-gradient-burgundy absolute right-24 bottom-0 h-50 w-50 rounded-full opacity-50"></div>
+              {/* <div className="radial-gradient-mauve absolute right-0 bottom-0 h-50 w-50 rounded-full opacity-50"></div>
+              <div className="radial-gradient-burgundy absolute right-24 bottom-0 h-50 w-50 rounded-full opacity-50"></div> */}
             </div>
+          </div>
+          <div className="relative flex items-center gap-0">
+            <div className="radial-gradient-mauve absolute right-0 bottom-0 z-10 h-72 w-72 rounded-full opacity-50"></div>
+            <div className="radial-gradient-burgundy absolute right-24 bottom-0 z-10 h-72 w-72 rounded-full opacity-50"></div>
 
-            {/* 						<div className="bg-black w-40 h-0.5 absolute bottom-1"></div> */}
+            <div className="absolute bottom-0 z-10 h-0.5 w-full bg-black"></div>
+            <div className="absolute bottom-0 -left-100 z-10 h-0.5 w-2xl bg-black"></div>
+            <div className="h-[103px] min-w-[640px] flex-0 flex-col justify-between">
+              <div className="absolute top-0 left-0 z-10 h-[103px] w-32 overflow-hidden">
+                <div className="bg-wine-mauve absolute -top-16 -left-16 h-32 w-32 rounded-full opacity-80"></div>
+              </div>
+              <div className="absolute top-0 left-0 z-10 h-[103px] w-32 overflow-hidden">
+                <div className="bg-wine-burgundy absolute -bottom-16 -left-16 h-32 w-32 rounded-full opacity-80"></div>
+              </div>
+              <Image
+                src="/sunset-over-lush-green-hills-and-coffee-plantation-photo-min-2.jpg"
+                alt="Man holding wine glass"
+                width={1309}
+                height={495}
+                className="bottom-0 h-full w-full object-cover grayscale"
+              />
+            </div>
+            {/* Right Content */}
+            <div className="relative h-[103px] flex-1 flex-col justify-between overflow-hidden">
+              <div className="absolute right-0 h-full w-0.5 bg-black"></div>
+              <div className="absolute left-0 h-full w-0.5 bg-black"></div>
+
+              <div className="relative -top-[9px]">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="640"
+                  height="40"
+                  viewBox="0 0 640 40"
+                >
+                  {/* <!-- midline at y=20, amplitude ≈10, wavelength ≈80 --> */}
+                  <path
+                    d="M 0 10 
+C 20 10 20 30 40 30
+C 60 30 60 10 80 10
+C 100 10 100 30 120 30
+C 140 30 140 10 160 10
+C 180 10 180 30 200 30
+C 220 30 220 10 240 10
+C 260 10 260 30 280 30
+C 300 30 300 10 320 10
+C 340 10 340 30 360 30
+C 380 30 380 10 400 10
+C 420 10 420 30 440 30
+C 460 30 460 10 480 10
+C 500 10 500 30 520 30
+C 540 30 540 10 560 10
+C 580 10 580 30 600 30
+C 620 30 620 10 640 10
+"
+                    fill="none"
+                    stroke="#222"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              </div>
+              <div className="relative -top-[9px]">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="640"
+                  height="40"
+                  viewBox="0 0 640 40"
+                >
+                  {/* <!-- midline at y=20, amplitude ≈10, wavelength ≈80 --> */}
+                  <path
+                    d="M 0 10 
+C 20 10 20 30 40 30
+C 60 30 60 10 80 10
+C 100 10 100 30 120 30
+C 140 30 140 10 160 10
+C 180 10 180 30 200 30
+C 220 30 220 10 240 10
+C 260 10 260 30 280 30
+C 300 30 300 10 320 10
+C 340 10 340 30 360 30
+C 380 30 380 10 400 10
+C 420 10 420 30 440 30
+C 460 30 460 10 480 10
+C 500 10 500 30 520 30
+C 540 30 540 10 560 10
+C 580 10 580 30 600 30
+C 620 30 620 10 640 10
+"
+                    fill="none"
+                    stroke="#222"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              </div>
+              <div className="relative -top-[9px]">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="640"
+                  height="40"
+                  viewBox="0 0 640 40"
+                >
+                  {/* <!-- midline at y=20, amplitude ≈10, wavelength ≈80 --> */}
+                  <path
+                    d="M 0 10 
+C 20 10 20 30 40 30
+C 60 30 60 10 80 10
+C 100 10 100 30 120 30
+C 140 30 140 10 160 10
+C 180 10 180 30 200 30
+C 220 30 220 10 240 10
+C 260 10 260 30 280 30
+C 300 30 300 10 320 10
+C 340 10 340 30 360 30
+C 380 30 380 10 400 10
+C 420 10 420 30 440 30
+C 460 30 460 10 480 10
+C 500 10 500 30 520 30
+C 540 30 540 10 560 10
+C 580 10 580 30 600 30
+C 620 30 620 10 640 10
+"
+                    fill="none"
+                    stroke="#222"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              </div>
+              <div className="relative -top-[9px]">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="640"
+                  height="40"
+                  viewBox="0 0 640 40"
+                >
+                  {/* <!-- midline at y=20, amplitude ≈10, wavelength ≈80 --> */}
+                  <path
+                    d="M 0 10 
+C 20 10 20 30 40 30
+C 60 30 60 10 80 10
+C 100 10 100 30 120 30
+C 140 30 140 10 160 10
+C 180 10 180 30 200 30
+C 220 30 220 10 240 10
+C 260 10 260 30 280 30
+C 300 30 300 10 320 10
+C 340 10 340 30 360 30
+C 380 30 380 10 400 10
+C 420 10 420 30 440 30
+C 460 30 460 10 480 10
+C 500 10 500 30 520 30
+C 540 30 540 10 560 10
+C 580 10 580 30 600 30
+C 620 30 620 10 640 10
+"
+                    fill="none"
+                    stroke="#222"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              </div>
+            </div>
           </div>
         </div>
       </main>
